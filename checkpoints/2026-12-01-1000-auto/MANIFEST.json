@@ -1,0 +1,39 @@
+{
+ "checkpoint": "2026-12-01-1000-auto",
+ "created_utc": "2026-12-01T10:00:40.229157+00:00",
+ "git_head": "92fc0a9a68f4f951543bca57f60dd79989cb3dac",
+ "python": "3.13.18",
+ "universe": [
+  "GOOGL",
+  "TSLA",
+  "NDAQ",
+  "HOOD",
+  "VIRT",
+  "GS",
+  "MS",
+  "RKLB",
+  "ASTS",
+  "LMT",
+  "^GSPC",
+  "^NDX",
+  "^VIX"
+ ],
+ "artifacts": {
+  "universe_prices.parquet": "49dcbd59157e43e9",
+  "quality_reports.json": "23d4fcc7dfcb2c1c",
+  "sources.json": "c686ea1eacb27a05",
+  "polymarket.json": "3196379d808ad0f2",
+  "edgar_filings.json": "0f20619264fbf906",
+  "hn_attention.csv": "875e96b77cf67034",
+  "hn_meta.json": "09ce855fddd95f8a",
+  "wikipedia_pageviews.csv": "1ab683bcae8a61ce",
+  "risk_free.json": "58b4c0dd063d6fd5",
+  "benchmarks.json": "dda9703867070853",
+  "spcx_ohlcv.parquet": "531086bd52b6f04d",
+  "spcx_market.json": "7b4007466bb5cb73",
+  "montecarlo.json": "0a30725e42d85709",
+  "pip_freeze.txt": "9320dbed9d737062"
+ },
+ "errors": {},
+ "purpose": "Frozen evidence for the ex-post evaluation protocol in EVALUATION.md"
+}

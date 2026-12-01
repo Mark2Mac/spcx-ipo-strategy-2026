@@ -1,0 +1,164 @@
+[
+ {
+  "event": "Tesla and SpaceX merger officially announced by...?",
+  "market": "Tesla and SpaceX merger officially announced by June 30?",
+  "outcomes": {
+   "Yes": 0.0,
+   "No": 1.0
+  },
+  "volume": 606999.673596
+ },
+ {
+  "event": "Tesla and SpaceX merger officially announced by...?",
+  "market": "Tesla and SpaceX merger officially announced by December 31?",
+  "outcomes": {
+   "Yes": 0.425,
+   "No": 0.575
+  },
+  "volume": 485497.85327799997
+ },
+ {
+  "event": "Tesla and SpaceX merger officially announced by...?",
+  "market": "Tesla and SpaceX merger officially announced by September 30?",
+  "outcomes": {
+   "Yes": 0.0,
+   "No": 1.0
+  },
+  "volume": 415591.306079
+ },
+ {
+  "event": "Tesla and SpaceX merger officially announced by...?",
+  "market": "Tesla and SpaceX merger officially announced by December 31, 2027?",
+  "outcomes": {
+   "Yes": 0.905,
+   "No": 0.095
+  },
+  "volume": 149930.78490899998
+ },
+ {
+  "event": "SpaceX Starship fully reusable before 2027?",
+  "market": "SpaceX Starship fully reusable before 2027?",
+  "outcomes": {
+   "Yes": 0.345,
+   "No": 0.655
+  },
+  "volume": 125880.16412999999
+ },
+ {
+  "event": "Tesla and SpaceX merger officially announced by...?",
+  "market": "Tesla and SpaceX merger officially announced by June 30, 2027?",
+  "outcomes": {
+   "Yes": 0.89,
+   "No": 0.11
+  },
+  "volume": 115702.14706899997
+ },
+ {
+  "event": "Tesla and SpaceX merger officially announced by...?",
+  "market": "Tesla and SpaceX merger officially announced by January 31, 2027?",
+  "outcomes": {
+   "Yes": 0.685,
+   "No": 0.315
+  },
+  "volume": 101414.408038
+ },
+ {
+  "event": "Tesla and SpaceX merger officially announced by...?",
+  "market": "Tesla and SpaceX merger officially announced by February 28, 2027?",
+  "outcomes": {
+   "Yes": 0.8,
+   "No": 0.2
+  },
+  "volume": 78143.22233
+ },
+ {
+  "event": "Two SpaceX Starships dock together by\u2026?",
+  "market": "Will two SpaceX Starships dock together by December 31, 2026?",
+  "outcomes": {
+   "Yes": 0.025,
+   "No": 0.975
+  },
+  "volume": 60968.205675
+ },
+ {
+  "event": "Two SpaceX Starships dock together by\u2026?",
+  "market": "Will two SpaceX Starships dock together by December 31, 2027?",
+  "outcomes": {
+   "Yes": 0.665,
+   "No": 0.335
+  },
+  "volume": 42609.789080999995
+ },
+ {
+  "event": "SpaceX becomes a US mobile carrier by ___?",
+  "market": "SpaceX becomes a US mobile carrier by June 30, 2027?",
+  "outcomes": {
+   "Yes": 0.245,
+   "No": 0.755
+  },
+  "volume": 37554.063222000004
+ },
+ {
+  "event": "SpaceX becomes a US mobile carrier by ___?",
+  "market": "SpaceX becomes a US mobile carrier by December 31, 2027?",
+  "outcomes": {
+   "Yes": 0.525,
+   "No": 0.475
+  },
+  "volume": 26698.22001
+ },
+ {
+  "event": "SpaceX Q4 2026 rocket launches?",
+  "market": "Will SpaceX report more than 37 rocket launches in Q4 2026?",
+  "outcomes": {
+   "Yes": 0.0515,
+   "No": 0.9485
+  },
+  "volume": 1704.065545
+ },
+ {
+  "event": "SpaceX Q4 2026 rocket launches?",
+  "market": "Will SpaceX report more than 41 rocket launches in Q4 2026?",
+  "outcomes": {
+   "Yes": 0.042,
+   "No": 0.958
+  },
+  "volume": 1330.0500339999999
+ },
+ {
+  "event": "SpaceX Q4 2026 rocket launches?",
+  "market": "Will SpaceX report more than 45 rocket launches in Q4 2026?",
+  "outcomes": {
+   "Yes": 0.0355,
+   "No": 0.9645
+  },
+  "volume": 1171.905334
+ },
+ {
+  "event": "SpaceX Q4 2026 rocket launches?",
+  "market": "Will SpaceX report more than 39 rocket launches in Q4 2026?",
+  "outcomes": {
+   "Yes": 0.0495,
+   "No": 0.9505
+  },
+  "volume": 1077.6790550000003
+ },
+ {
+  "event": "SpaceX Q4 2026 rocket launches?",
+  "market": "Will SpaceX report more than 43 rocket launches in Q4 2026?",
+  "outcomes": {
+   "Yes": 0.05,
+   "No": 0.95
+  },
+  "volume": 1044.468314
+ },
+ {
+  "event": "SpaceX Q4 2026 rocket launches?",
+  "market": "Will SpaceX report more than 47 rocket launches in Q4 2026?",
+  "outcomes": {
+   "Yes": 0.0255,
+   "No": 0.9745
+  },
+  "volume": 235.475919
+ }
+]
