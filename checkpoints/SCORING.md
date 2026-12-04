@@ -1,6 +1,6 @@
 # Auto-scoring (predictions whose verify-date has passed)
 
-Scored 2026-12-01. Each prediction cites its own frozen evidence in the last column — different bases pin to different snapshots. Read-only on PREDICTIONS.md; this file is regenerated, not authoritative.
+Scored 2026-12-04. Each prediction cites its own frozen evidence in the last column — different bases pin to different snapshots. Read-only on PREDICTIONS.md; this file is regenerated, not authoritative.
 
 | # | Prediction | P(ex-ante) | Outcome | Detail | Evidence |
 |---|---|---|---|---|---|
