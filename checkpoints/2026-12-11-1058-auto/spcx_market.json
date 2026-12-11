@@ -1,0 +1,7623 @@
+{
+ "listed": true,
+ "last_close": 139.22000122070312,
+ "price_source": "yfinance",
+ "ohlcv_tail": [
+  {
+   "Date": "2026-11-27 00:00:00",
+   "Open": 131.19000244140625,
+   "High": 134.44000244140625,
+   "Low": 129.10000610351562,
+   "Close": 133.58999633789062,
+   "Volume": 51364400
+  },
+  {
+   "Date": "2026-11-30 00:00:00",
+   "Open": 131.44000244140625,
+   "High": 138.5,
+   "Low": 130.05999755859375,
+   "Close": 137.9199981689453,
+   "Volume": 93963700
+  },
+  {
+   "Date": "2026-12-01 00:00:00",
+   "Open": 139.1999969482422,
+   "High": 140.41000366210938,
+   "Low": 137.1999969482422,
+   "Close": 137.5,
+   "Volume": 85992600
+  },
+  {
+   "Date": "2026-12-02 00:00:00",
+   "Open": 135.25,
+   "High": 140.27999877929688,
+   "Low": 135.25,
+   "Close": 139.8699951171875,
+   "Volume": 58239800
+  },
+  {
+   "Date": "2026-12-03 00:00:00",
+   "Open": 138.41000366210938,
+   "High": 140.75999450683594,
+   "Low": 137.7100067138672,
+   "Close": 138.74000549316406,
+   "Volume": 68760800
+  },
+  {
+   "Date": "2026-12-04 00:00:00",
+   "Open": 136.11000061035156,
+   "High": 137.67999267578125,
+   "Low": 130.69000244140625,
+   "Close": 132.00999450683594,
+   "Volume": 71974600
+  },
+  {
+   "Date": "2026-12-07 00:00:00",
+   "Open": 131.66000366210938,
+   "High": 132.72000122070312,
+   "Low": 126.87999725341797,
+   "Close": 128.1999969482422,
+   "Volume": 84786400
+  },
+  {
+   "Date": "2026-12-08 00:00:00",
+   "Open": 128.47000122070312,
+   "High": 135.64999389648438,
+   "Low": 127.9800033569336,
+   "Close": 135.1300048828125,
+   "Volume": 80343800
+  },
+  {
+   "Date": "2026-12-09 00:00:00",
+   "Open": 132.72000122070312,
+   "High": 139.33999633789062,
+   "Low": 130.77999877929688,
+   "Close": 137.97999572753906,
+   "Volume": 119543400
+  },
+  {
+   "Date": "2026-12-10 00:00:00",
+   "Open": 138.60000610351562,
+   "High": 143.2899932861328,
+   "Low": 137.3800048828125,
+   "Close": 139.22000122070312,
+   "Volume": 93787900
+  }
+ ],
+ "shares_424b4": 13075865175,
+ "shares_424b4_asof": "2026-03-31",
+ "market_cap_424b4": 1820421965625.2495,
+ "option_chains": {
+  "2026-12-11": {
+   "calls": [
+    {
+     "strike": 5.0,
+     "lastPrice": 131.57,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 20.0,
+     "lastPrice": 98.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": null,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 25.0,
+     "lastPrice": 91.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": null,
+     "openInterest": 5.0
+    },
+    {
+     "strike": 35.0,
+     "lastPrice": 104.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": null,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 40.0,
+     "lastPrice": 102.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 50.0,
+     "lastPrice": 88.7,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 55.0,
+     "lastPrice": 77.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 3.0
+    },
+    {
+     "strike": 60.0,
+     "lastPrice": 70.69,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 65.0,
+     "lastPrice": 65.69,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 75.0,
+     "lastPrice": 64.09,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 23.0,
+     "openInterest": 3.0
+    },
+    {
+     "strike": 76.0,
+     "lastPrice": 63.13,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 77.0,
+     "lastPrice": 61.3,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 78.0,
+     "lastPrice": 60.32,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 79.0,
+     "lastPrice": 60.12,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 80.0,
+     "lastPrice": 59.13,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 16.0,
+     "openInterest": 173.0
+    },
+    {
+     "strike": 81.0,
+     "lastPrice": 57.28,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 82.0,
+     "lastPrice": 56.28,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 83.0,
+     "lastPrice": 54.96,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 7.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 84.0,
+     "lastPrice": 53.98,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 85.0,
+     "lastPrice": 52.98,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 11.0,
+     "openInterest": 7.0
+    },
+    {
+     "strike": 86.0,
+     "lastPrice": 52.56,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 87.0,
+     "lastPrice": 51.62,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 88.0,
+     "lastPrice": 50.87,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 89.0,
+     "lastPrice": 49.93,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 31.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 90.0,
+     "lastPrice": 48.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 15.0,
+     "openInterest": 25.0
+    },
+    {
+     "strike": 91.0,
+     "lastPrice": 48.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 92.0,
+     "lastPrice": 46.16,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 93.0,
+     "lastPrice": 45.15,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 94.0,
+     "lastPrice": 44.39,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 95.0,
+     "lastPrice": 44.34,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 16.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 96.0,
+     "lastPrice": 43.56,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 97.0,
+     "lastPrice": 42.6,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 98.0,
+     "lastPrice": 41.66,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 99.0,
+     "lastPrice": 40.19,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 100.0,
+     "lastPrice": 39.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 23.0,
+     "openInterest": 325.0
+    },
+    {
+     "strike": 101.0,
+     "lastPrice": 38.62,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 10.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 102.0,
+     "lastPrice": 37.66,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 103.0,
+     "lastPrice": 36.06,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 104.0,
+     "lastPrice": 34.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 17.0,
+     "openInterest": 2.0
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 33.61,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 19.0,
+     "openInterest": 129.0
+    },
+    {
+     "strike": 106.0,
+     "lastPrice": 33.04,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 107.0,
+     "lastPrice": 32.08,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 108.0,
+     "lastPrice": 32.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 29.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 42.0
+    },
+    {
+     "strike": 111.0,
+     "lastPrice": 28.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 112.0,
+     "lastPrice": 26.55,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 113.0,
+     "lastPrice": 25.62,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 114.0,
+     "lastPrice": 18.18,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 15.0
+    },
+    {
+     "strike": 115.0,
+     "lastPrice": 23.13,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 222.0
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 22.2,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 67.0
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 21.11,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 40.0,
+     "openInterest": 27.0
+    },
+    {
+     "strike": 118.0,
+     "lastPrice": 20.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 12.0,
+     "openInterest": 85.0
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 20.51,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 7.0,
+     "openInterest": 72.0
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 19.47,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 70.0,
+     "openInterest": 1972.0
+    },
+    {
+     "strike": 121.0,
+     "lastPrice": 17.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 18.0,
+     "openInterest": 95.0
+    },
+    {
+     "strike": 122.0,
+     "lastPrice": 16.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 10.0,
+     "openInterest": 34.0
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 15.17,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 22.0,
+     "openInterest": 215.0
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 17.2,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 6.0,
+     "openInterest": 188.0
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 14.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 324.0,
+     "openInterest": 461.0
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 11.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 64.0,
+     "openInterest": 3319.0
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 13.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 7.0,
+     "openInterest": 102.0
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 10.35,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 388.0,
+     "openInterest": 532.0
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 10.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 137.0,
+     "openInterest": 658.0
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 9.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 620.0,
+     "openInterest": 2404.0
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 8.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 155.0,
+     "openInterest": 4675.0
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 7.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 440.0,
+     "openInterest": 2243.0
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 6.75,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 423.0,
+     "openInterest": 1089.0
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 5.95,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 632.0,
+     "openInterest": 3737.0
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 5.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2419.0,
+     "openInterest": 6439.0
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 4.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 952.0,
+     "openInterest": 4818.0
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 3.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1912.0,
+     "openInterest": 17882.0
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 3.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 8906.0,
+     "openInterest": 4384.0
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 2.46,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 12625.0,
+     "openInterest": 5523.0
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 1.97,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 34917.0,
+     "openInterest": 20805.0
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 1.53,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 21366.0,
+     "openInterest": 2513.0
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 1.17,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 40297.0,
+     "openInterest": 45120.0
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 0.88,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 16991.0,
+     "openInterest": 3425.0
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 0.65,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 10362.0,
+     "openInterest": 4395.0
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 0.46,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 40878.0,
+     "openInterest": 48079.0
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 0.34,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 10165.0,
+     "openInterest": 5004.0
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 0.24,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 6292.0,
+     "openInterest": 24522.0
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 0.19,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 6836.0,
+     "openInterest": 2344.0
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 0.14,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 2590.0,
+     "openInterest": 1259.0
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 0.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 25331.0,
+     "openInterest": 17538.0
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 7301.0,
+     "openInterest": 1899.0
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2481.0,
+     "openInterest": 14547.0
+    },
+    {
+     "strike": 157.5,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 626.0,
+     "openInterest": 153.0
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1587.0,
+     "openInterest": 4600.0
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 360.0,
+     "openInterest": 1880.0
+    },
+    {
+     "strike": 170.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 253.0,
+     "openInterest": 1578.0
+    },
+    {
+     "strike": 175.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 220.0,
+     "openInterest": 1026.0
+    },
+    {
+     "strike": 180.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 20.0,
+     "openInterest": 1340.0
+    },
+    {
+     "strike": 185.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 3003.0
+    },
+    {
+     "strike": 190.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 5.0,
+     "openInterest": 615.0
+    },
+    {
+     "strike": 195.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3.0,
+     "openInterest": 315.0
+    },
+    {
+     "strike": 200.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3.0,
+     "openInterest": 724.0
+    },
+    {
+     "strike": 205.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 15.0,
+     "openInterest": 70.0
+    },
+    {
+     "strike": 210.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.000005,
+     "volume": 5.0,
+     "openInterest": 38.0
+    },
+    {
+     "strike": 215.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.000005,
+     "volume": 1.0,
+     "openInterest": 18.0
+    },
+    {
+     "strike": 220.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 200.0,
+     "openInterest": 344.0
+    },
+    {
+     "strike": 225.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 151.0
+    },
+    {
+     "strike": 230.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 197.0
+    },
+    {
+     "strike": 235.0,
+     "lastPrice": 0.11,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 29.0
+    },
+    {
+     "strike": 240.0,
+     "lastPrice": 0.09,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 37.0
+    },
+    {
+     "strike": 250.0,
+     "lastPrice": 0.07,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 32.0
+    },
+    {
+     "strike": 260.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3.0,
+     "openInterest": 29.0
+    },
+    {
+     "strike": 270.0,
+     "lastPrice": 0.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 26.0
+    },
+    {
+     "strike": 280.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4.0,
+     "openInterest": 7.0
+    }
+   ],
+   "puts": [
+    {
+     "strike": 5.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 10.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 15.0,
+     "lastPrice": 0.09,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 20.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 6.0,
+     "openInterest": 1010.0
+    },
+    {
+     "strike": 30.0,
+     "lastPrice": 0.01,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 40.0,
+     "lastPrice": 0.19,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": null,
+     "openInterest": 2.0
+    },
+    {
+     "strike": 45.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 18.0
+    },
+    {
+     "strike": 50.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 92.0
+    },
+    {
+     "strike": 55.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 195.0,
+     "openInterest": 190.0
+    },
+    {
+     "strike": 60.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 208.0
+    },
+    {
+     "strike": 65.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1000.0,
+     "openInterest": 827.0
+    },
+    {
+     "strike": 70.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 8000.0,
+     "openInterest": 8039.0
+    },
+    {
+     "strike": 75.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 9.0,
+     "openInterest": 196.0
+    },
+    {
+     "strike": 76.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 9.0,
+     "openInterest": 502.0
+    },
+    {
+     "strike": 77.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 35.0,
+     "openInterest": 798.0
+    },
+    {
+     "strike": 78.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 218.0,
+     "openInterest": 322.0
+    },
+    {
+     "strike": 79.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 31.0,
+     "openInterest": 73.0
+    },
+    {
+     "strike": 80.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4021.0,
+     "openInterest": 8023.0
+    },
+    {
+     "strike": 81.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3045.0,
+     "openInterest": 3409.0
+    },
+    {
+     "strike": 82.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3050.0,
+     "openInterest": 3527.0
+    },
+    {
+     "strike": 83.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4155.0,
+     "openInterest": 5502.0
+    },
+    {
+     "strike": 84.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 3126.0
+    },
+    {
+     "strike": 85.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3.0,
+     "openInterest": 4466.0
+    },
+    {
+     "strike": 86.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 103.0
+    },
+    {
+     "strike": 87.0,
+     "lastPrice": 0.09,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 32.0
+    },
+    {
+     "strike": 88.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 193.0
+    },
+    {
+     "strike": 89.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 115.0
+    },
+    {
+     "strike": 90.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.000005,
+     "volume": 30.0,
+     "openInterest": 3978.0
+    },
+    {
+     "strike": 91.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 395.0,
+     "openInterest": 295.0
+    },
+    {
+     "strike": 92.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 7.0,
+     "openInterest": 33.0
+    },
+    {
+     "strike": 93.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 300.0,
+     "openInterest": 422.0
+    },
+    {
+     "strike": 94.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 346.0
+    },
+    {
+     "strike": 95.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 156.0,
+     "openInterest": 1458.0
+    },
+    {
+     "strike": 96.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 211.0
+    },
+    {
+     "strike": 97.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 11.0
+    },
+    {
+     "strike": 98.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 6.0,
+     "openInterest": 402.0
+    },
+    {
+     "strike": 99.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 200.0,
+     "openInterest": 2050.0
+    },
+    {
+     "strike": 100.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 308.0,
+     "openInterest": 3872.0
+    },
+    {
+     "strike": 101.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4.0,
+     "openInterest": 36.0
+    },
+    {
+     "strike": 102.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 33.0,
+     "openInterest": 52.0
+    },
+    {
+     "strike": 103.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 47.0,
+     "openInterest": 194.0
+    },
+    {
+     "strike": 104.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 206.0,
+     "openInterest": 121.0
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 805.0,
+     "openInterest": 11266.0
+    },
+    {
+     "strike": 106.0,
+     "lastPrice": 0.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4.0,
+     "openInterest": 80.0
+    },
+    {
+     "strike": 107.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 137.0,
+     "openInterest": 383.0
+    },
+    {
+     "strike": 108.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 271.0,
+     "openInterest": 286.0
+    },
+    {
+     "strike": 109.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 17.0,
+     "openInterest": 275.0
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1558.0,
+     "openInterest": 18796.0
+    },
+    {
+     "strike": 111.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 422.0,
+     "openInterest": 202.0
+    },
+    {
+     "strike": 112.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 223.0,
+     "openInterest": 210.0
+    },
+    {
+     "strike": 113.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 87.0,
+     "openInterest": 1262.0
+    },
+    {
+     "strike": 114.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 64.0,
+     "openInterest": 590.0
+    },
+    {
+     "strike": 115.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1399.0,
+     "openInterest": 5440.0
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 69.0,
+     "openInterest": 537.0
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 156.0,
+     "openInterest": 1786.0
+    },
+    {
+     "strike": 118.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 328.0,
+     "openInterest": 11747.0
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 102.0,
+     "openInterest": 1789.0
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2112.0,
+     "openInterest": 5546.0
+    },
+    {
+     "strike": 121.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 187.0,
+     "openInterest": 1798.0
+    },
+    {
+     "strike": 122.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 321.0,
+     "openInterest": 1508.0
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 639.0,
+     "openInterest": 1265.0
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 380.0,
+     "openInterest": 2144.0
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 5187.0,
+     "openInterest": 6863.0
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 647.0,
+     "openInterest": 2259.0
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 0.07,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 671.0,
+     "openInterest": 2069.0
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 0.09,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1647.0,
+     "openInterest": 4300.0
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 0.14,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 1812.0,
+     "openInterest": 1543.0
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 0.18,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 10718.0,
+     "openInterest": 11603.0
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 0.26,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 2467.0,
+     "openInterest": 1609.0
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 0.36,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 4107.0,
+     "openInterest": 2617.0
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 0.47,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 3052.0,
+     "openInterest": 2090.0
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 0.63,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 7806.0,
+     "openInterest": 815.0
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 0.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 23979.0,
+     "openInterest": 4783.0
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 1.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 5860.0,
+     "openInterest": 2684.0
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 1.4,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 9675.0,
+     "openInterest": 1709.0
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 1.76,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 15211.0,
+     "openInterest": 483.0
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 2.19,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.007822421875,
+     "volume": 9877.0,
+     "openInterest": 1175.0
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 2.72,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 15578.0,
+     "openInterest": 5856.0
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 3.37,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5072.0,
+     "openInterest": 344.0
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 3.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 6243.0,
+     "openInterest": 879.0
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 4.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1963.0,
+     "openInterest": 197.0
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 5.38,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1208.0,
+     "openInterest": 146.0
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 6.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1000.0,
+     "openInterest": 852.0
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 7.2,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 157.0,
+     "openInterest": 40.0
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 9.3,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 78.0,
+     "openInterest": 42.0
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 8.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 69.0,
+     "openInterest": 59.0
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 10.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 143.0,
+     "openInterest": 14.0
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 10.95,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 374.0,
+     "openInterest": 387.0
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 12.4,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 7.0,
+     "openInterest": 46.0
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 15.95,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 173.0,
+     "openInterest": 106.0
+    },
+    {
+     "strike": 157.5,
+     "lastPrice": 17.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 11.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 20.87,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 84.0,
+     "openInterest": 55.0
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 33.84,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 7.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 170.0,
+     "lastPrice": 38.22,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 16.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 175.0,
+     "lastPrice": 36.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 40.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 180.0,
+     "lastPrice": 41.26,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 20.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 185.0,
+     "lastPrice": 46.2,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 190.0,
+     "lastPrice": 59.8,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 195.0,
+     "lastPrice": 58.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 200.0,
+     "lastPrice": 64.91,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 9.0
+    },
+    {
+     "strike": 205.0,
+     "lastPrice": 89.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 6.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 210.0,
+     "lastPrice": 94.5,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 220.0,
+     "lastPrice": 88.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 235.0,
+     "lastPrice": 104.08,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 240.0,
+     "lastPrice": 109.07,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 250.0,
+     "lastPrice": 120.99,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5.0,
+     "openInterest": 0.0
+    }
+   ]
+  },
+  "2026-12-14": {
+   "calls": [
+    {
+     "strike": 60.0,
+     "lastPrice": 68.45,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 90.0,
+     "lastPrice": 48.85,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 100.0,
+     "lastPrice": 35.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 3.0
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 29.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 10.0,
+     "openInterest": 10.0
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 29.8,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": null,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 113.0,
+     "lastPrice": 22.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 114.0,
+     "lastPrice": 24.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 115.0,
+     "lastPrice": 22.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 47.0,
+     "openInterest": 31.0
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 18.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 20.5,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 4.0,
+     "openInterest": 4.0
+    },
+    {
+     "strike": 118.0,
+     "lastPrice": 17.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 30.0,
+     "openInterest": 92.0
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 19.59,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 21.2,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 8.0,
+     "openInterest": 49.0
+    },
+    {
+     "strike": 121.0,
+     "lastPrice": 14.99,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 122.0,
+     "lastPrice": 15.68,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 14.58,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 13.64,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 20.0,
+     "openInterest": 25.0
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 14.43,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 3.0,
+     "openInterest": 26.0
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 12.43,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 3.0,
+     "openInterest": 47.0
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 13.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 33.0
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 15.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 11.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 26.0,
+     "openInterest": 134.0
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 9.97,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 145.0,
+     "openInterest": 444.0
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 8.32,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 10.0,
+     "openInterest": 192.0
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 8.52,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 33.0,
+     "openInterest": 760.0
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 7.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 71.0,
+     "openInterest": 179.0
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 6.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 103.0,
+     "openInterest": 271.0
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 5.8,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 256.0,
+     "openInterest": 787.0
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 5.31,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 231.0,
+     "openInterest": 485.0
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 4.65,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 386.0,
+     "openInterest": 968.0
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 4.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 740.0,
+     "openInterest": 275.0
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 3.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1145.0,
+     "openInterest": 105.0
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 3.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.015634843750000002,
+     "volume": 3415.0,
+     "openInterest": 1390.0
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 2.5,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 700.0,
+     "openInterest": 244.0
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 2.12,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 2666.0,
+     "openInterest": 305.0
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 1.74,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 1817.0,
+     "openInterest": 279.0
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 1.4,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 1337.0,
+     "openInterest": 243.0
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 1.18,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 1991.0,
+     "openInterest": 799.0
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 0.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 982.0,
+     "openInterest": 180.0
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 0.74,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 792.0,
+     "openInterest": 214.0
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 0.58,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 887.0,
+     "openInterest": 186.0
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 0.47,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 457.0,
+     "openInterest": 199.0
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 0.36,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 4781.0,
+     "openInterest": 1844.0
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 0.19,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 726.0,
+     "openInterest": 59.0
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 0.11,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 893.0,
+     "openInterest": 1012.0
+    },
+    {
+     "strike": 157.5,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 82.0,
+     "openInterest": 12.0
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 281.0,
+     "openInterest": 165.0
+    },
+    {
+     "strike": 162.5,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 23.0,
+     "openInterest": 224.0
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 26.0,
+     "openInterest": 266.0
+    },
+    {
+     "strike": 167.5,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 39.0,
+     "openInterest": 48.0
+    },
+    {
+     "strike": 170.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 36.0,
+     "openInterest": 202.0
+    },
+    {
+     "strike": 172.5,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 175.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4.0,
+     "openInterest": 90.0
+    },
+    {
+     "strike": 180.0,
+     "lastPrice": 0.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": null,
+     "openInterest": 9.0
+    },
+    {
+     "strike": 185.0,
+     "lastPrice": 0.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 2.0
+    }
+   ],
+   "puts": [
+    {
+     "strike": 55.0,
+     "lastPrice": 0.01,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 65.0,
+     "lastPrice": 0.03,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 80.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 9.0,
+     "openInterest": 6.0
+    },
+    {
+     "strike": 85.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 7.0,
+     "openInterest": 4.0
+    },
+    {
+     "strike": 90.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 200.0,
+     "openInterest": 98.0
+    },
+    {
+     "strike": 95.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 4.0
+    },
+    {
+     "strike": 100.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 190.0
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 136.0,
+     "openInterest": 600.0
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 13.0,
+     "openInterest": 1330.0
+    },
+    {
+     "strike": 113.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 17.0,
+     "openInterest": 173.0
+    },
+    {
+     "strike": 114.0,
+     "lastPrice": 0.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 115.0,
+     "lastPrice": 0.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 9.0,
+     "openInterest": 207.0
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 7.0,
+     "openInterest": 207.0
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 0.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 36.0,
+     "openInterest": 64.0
+    },
+    {
+     "strike": 118.0,
+     "lastPrice": 0.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 36.0,
+     "openInterest": 166.0
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 0.12,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 7.0,
+     "openInterest": 70.0
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 0.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 131.0,
+     "openInterest": 325.0
+    },
+    {
+     "strike": 121.0,
+     "lastPrice": 0.12,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 34.0,
+     "openInterest": 139.0
+    },
+    {
+     "strike": 122.0,
+     "lastPrice": 0.14,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 27.0,
+     "openInterest": 90.0
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 0.16,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 729.0,
+     "openInterest": 111.0
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 0.18,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 4059.0,
+     "openInterest": 1193.0
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 0.24,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 3816.0,
+     "openInterest": 495.0
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 0.31,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 354.0,
+     "openInterest": 265.0
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 0.38,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 241.0,
+     "openInterest": 163.0
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 0.4,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 207.0,
+     "openInterest": 182.0
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 0.56,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 196.0,
+     "openInterest": 559.0
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 0.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 1052.0,
+     "openInterest": 2086.0
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 0.77,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 687.0,
+     "openInterest": 341.0
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 0.99,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 425.0,
+     "openInterest": 459.0
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 1.17,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 604.0,
+     "openInterest": 69.0
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 1.42,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 354.0,
+     "openInterest": 166.0
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 1.74,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 2704.0,
+     "openInterest": 498.0
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 1.95,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 284.0,
+     "openInterest": 110.0
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 2.34,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 2706.0,
+     "openInterest": 88.0
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 2.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 862.0,
+     "openInterest": 113.0
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 3.18,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0039162109375,
+     "volume": 2010.0,
+     "openInterest": 25.0
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 3.65,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 730.0,
+     "openInterest": 754.0
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 4.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 591.0,
+     "openInterest": 20.0
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 4.8,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 803.0,
+     "openInterest": 39.0
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 5.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 5.84,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 181.0,
+     "openInterest": 35.0
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 7.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 58.0,
+     "openInterest": 18.0
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 7.75,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 163.0,
+     "openInterest": 3.0
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 6.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 49.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 7.8,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 20.0,
+     "openInterest": 2.0
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 7.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 13.0,
+     "openInterest": 2.0
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 7.75,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 14.0
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 15.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": null,
+     "openInterest": 5.0
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 16.62,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 819.0,
+     "openInterest": 28.0
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 20.5,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 24.0
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 27.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 170.0,
+     "lastPrice": 35.5,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    }
+   ]
+  },
+  "2026-12-16": {
+   "calls": [
+    {
+     "strike": 70.0,
+     "lastPrice": 69.93,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": null,
+     "openInterest": 10.0
+    },
+    {
+     "strike": 95.0,
+     "lastPrice": 44.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": null,
+     "openInterest": 10.0
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 29.3,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 14.0
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 27.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 16.0,
+     "openInterest": 46.0
+    },
+    {
+     "strike": 113.0,
+     "lastPrice": 20.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 11.0
+    },
+    {
+     "strike": 114.0,
+     "lastPrice": 20.76,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 115.0,
+     "lastPrice": 19.79,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 18.96,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 18.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 19.08,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 18.67,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 121.0,
+     "lastPrice": 17.72,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 122.0,
+     "lastPrice": 16.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 60.0
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 15.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 4.0,
+     "openInterest": 2.0
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 16.22,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 14.08,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 15.75,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 11.9,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 11.34,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 11.4,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 3.0,
+     "openInterest": 38.0
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 10.35,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 53.0,
+     "openInterest": 249.0
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 10.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 11.0,
+     "openInterest": 63.0
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 9.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 6.0,
+     "openInterest": 129.0
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 7.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 37.0,
+     "openInterest": 165.0
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 7.51,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 90.0,
+     "openInterest": 117.0
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 7.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 118.0,
+     "openInterest": 173.0
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 5.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 132.0,
+     "openInterest": 68.0
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 5.8,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 91.0,
+     "openInterest": 196.0
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 4.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 232.0,
+     "openInterest": 164.0
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 4.47,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 755.0,
+     "openInterest": 305.0
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 4.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.015634843750000002,
+     "volume": 1099.0,
+     "openInterest": 430.0
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 3.63,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 666.0,
+     "openInterest": 464.0
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 3.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 831.0,
+     "openInterest": 49.0
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 2.82,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 400.0,
+     "openInterest": 252.0
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 2.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 262.0,
+     "openInterest": 60.0
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 2.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 1165.0,
+     "openInterest": 584.0
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 1.73,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 244.0,
+     "openInterest": 91.0
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 1.46,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 450.0,
+     "openInterest": 63.0
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 1.26,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 330.0,
+     "openInterest": 83.0
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 1.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 160.0,
+     "openInterest": 189.0
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 0.86,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 653.0,
+     "openInterest": 718.0
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 0.58,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 142.0,
+     "openInterest": 108.0
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 0.35,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 296.0,
+     "openInterest": 341.0
+    },
+    {
+     "strike": 157.5,
+     "lastPrice": 0.24,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 78.0,
+     "openInterest": 19.0
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 0.14,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 329.0,
+     "openInterest": 881.0
+    },
+    {
+     "strike": 162.5,
+     "lastPrice": 0.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 10.0,
+     "openInterest": 13.0
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 0.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 26.0,
+     "openInterest": 28.0
+    },
+    {
+     "strike": 167.5,
+     "lastPrice": 0.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 170.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 35.0,
+     "openInterest": 464.0
+    },
+    {
+     "strike": 172.5,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 2.0,
+     "openInterest": 197.0
+    },
+    {
+     "strike": 175.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 12.0,
+     "openInterest": 101.0
+    },
+    {
+     "strike": 180.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 8.0,
+     "openInterest": 10.0
+    },
+    {
+     "strike": 185.0,
+     "lastPrice": 0.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": null,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 190.0,
+     "lastPrice": 0.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    }
+   ],
+   "puts": [
+    {
+     "strike": 75.0,
+     "lastPrice": 0.04,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 80.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 7.0,
+     "openInterest": 5.0
+    },
+    {
+     "strike": 85.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 98.0,
+     "openInterest": 127.0
+    },
+    {
+     "strike": 90.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 99.0
+    },
+    {
+     "strike": 95.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 7.0,
+     "openInterest": 21.0
+    },
+    {
+     "strike": 100.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 15.0,
+     "openInterest": 43.0
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 0.07,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 7.0,
+     "openInterest": 1067.0
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 0.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 106.0,
+     "openInterest": 390.0
+    },
+    {
+     "strike": 113.0,
+     "lastPrice": 0.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 7.0,
+     "openInterest": 165.0
+    },
+    {
+     "strike": 114.0,
+     "lastPrice": 0.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 4.0,
+     "openInterest": 8.0
+    },
+    {
+     "strike": 115.0,
+     "lastPrice": 0.19,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 15.0,
+     "openInterest": 59.0
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 0.25,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 0.21,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 118.0,
+     "lastPrice": 0.34,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 28.0,
+     "openInterest": 22.0
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 0.32,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 11.0,
+     "openInterest": 66.0
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 0.32,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 371.0,
+     "openInterest": 322.0
+    },
+    {
+     "strike": 121.0,
+     "lastPrice": 0.38,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 35.0,
+     "openInterest": 17.0
+    },
+    {
+     "strike": 122.0,
+     "lastPrice": 0.47,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 38.0,
+     "openInterest": 76.0
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 0.47,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 727.0,
+     "openInterest": 70.0
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 0.56,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 48.0,
+     "openInterest": 61.0
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 0.59,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 201.0,
+     "openInterest": 108.0
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 0.72,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 55.0,
+     "openInterest": 39.0
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 0.9,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 1.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 238.0,
+     "openInterest": 234.0
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 1.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 114.0,
+     "openInterest": 102.0
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 1.32,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 300.0,
+     "openInterest": 250.0
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 1.52,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 113.0,
+     "openInterest": 24.0
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 1.68,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 63.0,
+     "openInterest": 159.0
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 2.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 223.0,
+     "openInterest": 87.0
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 2.32,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 304.0,
+     "openInterest": 37.0
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 2.62,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 886.0,
+     "openInterest": 493.0
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 2.91,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 157.0,
+     "openInterest": 50.0
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 3.35,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 451.0,
+     "openInterest": 44.0
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 3.75,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.015634843750000002,
+     "volume": 1054.0,
+     "openInterest": 45.0
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 4.24,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0039162109375,
+     "volume": 387.0,
+     "openInterest": 64.0
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 4.76,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 657.0,
+     "openInterest": 110.0
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 5.2,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 115.0,
+     "openInterest": 4.0
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 5.75,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 6.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 463.0,
+     "openInterest": 6.0
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 6.95,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 7.5,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 30.0,
+     "openInterest": 9.0
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 8.95,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 18.0,
+     "openInterest": 50.0
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 8.85,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 9.9,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 10.35,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 12.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 6.0,
+     "openInterest": 13.0
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 15.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 157.5,
+     "lastPrice": 18.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 30.0,
+     "openInterest": 2.0
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 22.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": null,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 175.0,
+     "lastPrice": 35.75,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": null,
+     "openInterest": 0.0
+    }
+   ]
+  },
+  "2026-12-18": {
+   "calls": [
+    {
+     "strike": 5.0,
+     "lastPrice": 134.68,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 14.0
+    },
+    {
+     "strike": 10.0,
+     "lastPrice": 129.56,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 15.0,
+     "lastPrice": 124.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 20.0,
+     "lastPrice": 119.65,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 25.0,
+     "lastPrice": 114.62,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 3.0,
+     "openInterest": 2.0
+    },
+    {
+     "strike": 30.0,
+     "lastPrice": 109.73,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 4.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 35.0,
+     "lastPrice": 104.78,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 4.0,
+     "openInterest": 3.0
+    },
+    {
+     "strike": 40.0,
+     "lastPrice": 99.81,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 4.0,
+     "openInterest": 19.0
+    },
+    {
+     "strike": 45.0,
+     "lastPrice": 94.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 3.0,
+     "openInterest": 3.0
+    },
+    {
+     "strike": 50.0,
+     "lastPrice": 89.75,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 15.0
+    },
+    {
+     "strike": 55.0,
+     "lastPrice": 84.8,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 103.0
+    },
+    {
+     "strike": 60.0,
+     "lastPrice": 79.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 56.0
+    },
+    {
+     "strike": 65.0,
+     "lastPrice": 63.35,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 7.0
+    },
+    {
+     "strike": 70.0,
+     "lastPrice": 67.86,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 20.0,
+     "openInterest": 83.0
+    },
+    {
+     "strike": 75.0,
+     "lastPrice": 53.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5.0,
+     "openInterest": 126.0
+    },
+    {
+     "strike": 80.0,
+     "lastPrice": 59.12,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 41.0,
+     "openInterest": 2132.0
+    },
+    {
+     "strike": 85.0,
+     "lastPrice": 49.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 6.0,
+     "openInterest": 30.0
+    },
+    {
+     "strike": 90.0,
+     "lastPrice": 50.37,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 20.0,
+     "openInterest": 353.0
+    },
+    {
+     "strike": 95.0,
+     "lastPrice": 36.98,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 85.0,
+     "openInterest": 50.0
+    },
+    {
+     "strike": 100.0,
+     "lastPrice": 39.3,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 49.0,
+     "openInterest": 2526.0
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 34.79,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 10.0,
+     "openInterest": 200.0
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 29.67,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 19.0,
+     "openInterest": 6503.0
+    },
+    {
+     "strike": 115.0,
+     "lastPrice": 26.42,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 3.0,
+     "openInterest": 4566.0
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 25.47,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 31.0,
+     "openInterest": 85.0
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 21.52,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 97.0
+    },
+    {
+     "strike": 118.0,
+     "lastPrice": 21.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5.0,
+     "openInterest": 183.0
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 20.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 8.0,
+     "openInterest": 88.0
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 18.59,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 114.0,
+     "openInterest": 5827.0
+    },
+    {
+     "strike": 121.0,
+     "lastPrice": 18.52,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 117.0
+    },
+    {
+     "strike": 122.0,
+     "lastPrice": 17.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 292.0
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 14.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5.0,
+     "openInterest": 182.0
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 15.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 6.0,
+     "openInterest": 246.0
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 15.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 526.0,
+     "openInterest": 6573.0
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 14.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 10.0,
+     "openInterest": 253.0
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 14.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 46.0,
+     "openInterest": 1170.0
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 12.8,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 12.0,
+     "openInterest": 1002.0
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 12.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 66.0,
+     "openInterest": 597.0
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 11.46,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1738.0,
+     "openInterest": 7900.0
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 10.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 30.0,
+     "openInterest": 3641.0
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 9.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 168.0,
+     "openInterest": 583.0
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 8.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 164.0,
+     "openInterest": 1117.0
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 8.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 234.0,
+     "openInterest": 1445.0
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 7.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1520.0,
+     "openInterest": 15022.0
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 7.28,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1182.0,
+     "openInterest": 1705.0
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 6.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 447.0,
+     "openInterest": 2910.0
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 6.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 916.0,
+     "openInterest": 1076.0
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 5.56,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2265.0,
+     "openInterest": 1975.0
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 5.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.015634843750000002,
+     "volume": 11455.0,
+     "openInterest": 28650.0
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 4.31,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 913.0,
+     "openInterest": 1138.0
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 4.18,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 1606.0,
+     "openInterest": 1659.0
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 3.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 3051.0,
+     "openInterest": 2174.0
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 3.3,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 2.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 18700.0,
+     "openInterest": 32395.0
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 2.59,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 2.31,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 2.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 1.83,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 1.54,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 33397.0,
+     "openInterest": 37218.0
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 1.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 4258.0,
+     "openInterest": 2140.0
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 0.74,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 7899.0,
+     "openInterest": 23633.0
+    },
+    {
+     "strike": 157.5,
+     "lastPrice": 0.52,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 625.0,
+     "openInterest": 523.0
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 0.35,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 3595.0,
+     "openInterest": 22556.0
+    },
+    {
+     "strike": 162.5,
+     "lastPrice": 0.25,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 0.19,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 3870.0,
+     "openInterest": 20411.0
+    },
+    {
+     "strike": 170.0,
+     "lastPrice": 0.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 396.0,
+     "openInterest": 21702.0
+    },
+    {
+     "strike": 175.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 934.0,
+     "openInterest": 9343.0
+    },
+    {
+     "strike": 180.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 171.0,
+     "openInterest": 24891.0
+    },
+    {
+     "strike": 185.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 315.0,
+     "openInterest": 15391.0
+    },
+    {
+     "strike": 190.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 22.0,
+     "openInterest": 18657.0
+    },
+    {
+     "strike": 195.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 111.0,
+     "openInterest": 6645.0
+    },
+    {
+     "strike": 200.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 769.0,
+     "openInterest": 51150.0
+    },
+    {
+     "strike": 205.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1668.0,
+     "openInterest": 10479.0
+    },
+    {
+     "strike": 210.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3.0,
+     "openInterest": 10516.0
+    },
+    {
+     "strike": 215.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 2471.0
+    },
+    {
+     "strike": 220.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 5.0,
+     "openInterest": 5898.0
+    },
+    {
+     "strike": 225.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 40.0,
+     "openInterest": 7282.0
+    },
+    {
+     "strike": 230.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 78.0,
+     "openInterest": 3042.0
+    },
+    {
+     "strike": 235.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 2396.0
+    },
+    {
+     "strike": 240.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 2421.0
+    },
+    {
+     "strike": 245.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1702.0,
+     "openInterest": 3633.0
+    },
+    {
+     "strike": 250.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 55.0,
+     "openInterest": 4783.0
+    },
+    {
+     "strike": 255.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 11.0,
+     "openInterest": 4972.0
+    },
+    {
+     "strike": 260.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 521.0,
+     "openInterest": 1210.0
+    },
+    {
+     "strike": 265.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 57.0,
+     "openInterest": 442.0
+    },
+    {
+     "strike": 270.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 5540.0
+    },
+    {
+     "strike": 275.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 100.0,
+     "openInterest": 3966.0
+    },
+    {
+     "strike": 280.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 5.0,
+     "openInterest": 2289.0
+    },
+    {
+     "strike": 285.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 7.0,
+     "openInterest": 381.0
+    },
+    {
+     "strike": 290.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4.0,
+     "openInterest": 1728.0
+    },
+    {
+     "strike": 295.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3.0,
+     "openInterest": 136.0
+    },
+    {
+     "strike": 300.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 6.0,
+     "openInterest": 5938.0
+    },
+    {
+     "strike": 305.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 233.0
+    },
+    {
+     "strike": 310.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 250.0,
+     "openInterest": 2427.0
+    },
+    {
+     "strike": 315.0,
+     "lastPrice": 0.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 663.0
+    },
+    {
+     "strike": 320.0,
+     "lastPrice": 0.67,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3.0,
+     "openInterest": 410.0
+    },
+    {
+     "strike": 325.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 1252.0
+    },
+    {
+     "strike": 330.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 1270.0
+    },
+    {
+     "strike": 335.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 672.0
+    },
+    {
+     "strike": 340.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 12.0,
+     "openInterest": 531.0
+    },
+    {
+     "strike": 345.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 10.0,
+     "openInterest": 142.0
+    },
+    {
+     "strike": 350.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 9376.0
+    },
+    {
+     "strike": 355.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 80.0,
+     "openInterest": 1771.0
+    },
+    {
+     "strike": 360.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 1223.0
+    },
+    {
+     "strike": 365.0,
+     "lastPrice": 1.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3.0,
+     "openInterest": 87.0
+    },
+    {
+     "strike": 370.0,
+     "lastPrice": 0.53,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4.0,
+     "openInterest": 98.0
+    },
+    {
+     "strike": 375.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 7.0,
+     "openInterest": 223.0
+    },
+    {
+     "strike": 380.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 610.0
+    },
+    {
+     "strike": 385.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3.0,
+     "openInterest": 40.0
+    },
+    {
+     "strike": 390.0,
+     "lastPrice": 0.05,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 198.0
+    },
+    {
+     "strike": 395.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 10.0,
+     "openInterest": 150.0
+    },
+    {
+     "strike": 400.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 2691.0
+    },
+    {
+     "strike": 405.0,
+     "lastPrice": 0.11,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 341.0
+    },
+    {
+     "strike": 410.0,
+     "lastPrice": 0.07,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 163.0
+    },
+    {
+     "strike": 415.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 2185.0
+    },
+    {
+     "strike": 420.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 30.0,
+     "openInterest": 477.0
+    },
+    {
+     "strike": 425.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 2268.0
+    },
+    {
+     "strike": 430.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 5.0,
+     "openInterest": 167.0
+    },
+    {
+     "strike": 435.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 5.0,
+     "openInterest": 513.0
+    },
+    {
+     "strike": 440.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 201.0,
+     "openInterest": 1771.0
+    },
+    {
+     "strike": 445.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 403.0
+    },
+    {
+     "strike": 450.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 11.0,
+     "openInterest": 6600.0
+    }
+   ],
+   "puts": [
+    {
+     "strike": 5.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 713.0
+    },
+    {
+     "strike": 10.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 9550.0,
+     "openInterest": 9617.0
+    },
+    {
+     "strike": 15.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 3830.0,
+     "openInterest": 7994.0
+    },
+    {
+     "strike": 20.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1000.0,
+     "openInterest": 3969.0
+    },
+    {
+     "strike": 25.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4.0,
+     "openInterest": 2466.0
+    },
+    {
+     "strike": 30.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 628.0
+    },
+    {
+     "strike": 35.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1000.0,
+     "openInterest": 2175.0
+    },
+    {
+     "strike": 40.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1001.0,
+     "openInterest": 2046.0
+    },
+    {
+     "strike": 45.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1.0,
+     "openInterest": 1806.0
+    },
+    {
+     "strike": 50.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 1005.0,
+     "openInterest": 8029.0
+    },
+    {
+     "strike": 55.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 2.0,
+     "openInterest": 3798.0
+    },
+    {
+     "strike": 60.0,
+     "lastPrice": 0.01,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 417.0,
+     "openInterest": 4978.0
+    },
+    {
+     "strike": 65.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 86.0,
+     "openInterest": 5947.0
+    },
+    {
+     "strike": 70.0,
+     "lastPrice": 0.02,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 24.0,
+     "openInterest": 5702.0
+    },
+    {
+     "strike": 75.0,
+     "lastPrice": 0.03,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 575.0,
+     "openInterest": 7563.0
+    },
+    {
+     "strike": 80.0,
+     "lastPrice": 0.04,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 4110.0,
+     "openInterest": 16309.0
+    },
+    {
+     "strike": 85.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 56.0,
+     "openInterest": 8948.0
+    },
+    {
+     "strike": 90.0,
+     "lastPrice": 0.06,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 91.0,
+     "openInterest": 10349.0
+    },
+    {
+     "strike": 95.0,
+     "lastPrice": 0.08,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 238.0,
+     "openInterest": 6700.0
+    },
+    {
+     "strike": 100.0,
+     "lastPrice": 0.09,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 441.0,
+     "openInterest": 28130.0
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 0.13,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.500005,
+     "volume": 605.0,
+     "openInterest": 7931.0
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 0.19,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 1633.0,
+     "openInterest": 33582.0
+    },
+    {
+     "strike": 112.0,
+     "lastPrice": 0.26,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 113.0,
+     "lastPrice": 0.28,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 114.0,
+     "lastPrice": 0.37,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 115.0,
+     "lastPrice": 0.36,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 4133.0,
+     "openInterest": 31023.0
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 0.4,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 45.0,
+     "openInterest": 429.0
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 0.42,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 68.0,
+     "openInterest": 656.0
+    },
+    {
+     "strike": 118.0,
+     "lastPrice": 0.49,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 1657.0,
+     "openInterest": 38482.0
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 0.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 57.0,
+     "openInterest": 944.0
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 0.62,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 8722.0,
+     "openInterest": 22933.0
+    },
+    {
+     "strike": 121.0,
+     "lastPrice": 0.66,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 166.0,
+     "openInterest": 471.0
+    },
+    {
+     "strike": 122.0,
+     "lastPrice": 0.79,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 1458.0,
+     "openInterest": 2977.0
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 0.85,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.2500075,
+     "volume": 2170.0,
+     "openInterest": 3462.0
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 0.99,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 519.0,
+     "openInterest": 11702.0
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 1.16,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 5292.0,
+     "openInterest": 27919.0
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 1.31,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 321.0,
+     "openInterest": 3195.0
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 1.35,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 918.0,
+     "openInterest": 2875.0
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 1.65,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 747.0,
+     "openInterest": 1343.0
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 1.84,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 626.0,
+     "openInterest": 1305.0
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 2.07,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 6552.0,
+     "openInterest": 24183.0
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 2.21,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.12500875,
+     "volume": 1235.0,
+     "openInterest": 742.0
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 2.97,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 1803.0,
+     "openInterest": 1648.0
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 2.78,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 763.0,
+     "openInterest": 1330.0
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 3.12,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 451.0,
+     "openInterest": 37274.0
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 3.52,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.062509375,
+     "volume": 5903.0,
+     "openInterest": 24151.0
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 4.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 428.0,
+     "openInterest": 767.0
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 4.38,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0312596875,
+     "volume": 2221.0,
+     "openInterest": 644.0
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 4.72,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.015634843750000002,
+     "volume": 1390.0,
+     "openInterest": 437.0
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 5.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 0.0039162109375,
+     "volume": 1087.0,
+     "openInterest": 2040.0
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 5.68,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2899.0,
+     "openInterest": 22052.0
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 6.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 511.0,
+     "openInterest": 206.0
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 6.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1172.0,
+     "openInterest": 167.0
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 7.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 439.0,
+     "openInterest": 598.0
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 8.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 8.55,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 680.0,
+     "openInterest": 17633.0
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 9.3,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 10.85,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 11.71,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 11.43,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 12.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 4645.0,
+     "openInterest": 24252.0
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 13.96,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 3.0,
+     "openInterest": 241.0
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 16.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 540.0,
+     "openInterest": 9614.0
+    },
+    {
+     "strike": 157.5,
+     "lastPrice": 19.6,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 4.0,
+     "openInterest": 39.0
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 22.8,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 70.0,
+     "openInterest": 7253.0
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 26.0,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 23.0,
+     "openInterest": 2293.0
+    },
+    {
+     "strike": 170.0,
+     "lastPrice": 32.53,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 61.0,
+     "openInterest": 1523.0
+    },
+    {
+     "strike": 175.0,
+     "lastPrice": 37.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1805.0,
+     "openInterest": 1196.0
+    },
+    {
+     "strike": 180.0,
+     "lastPrice": 42.65,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 4791.0,
+     "openInterest": 1860.0
+    },
+    {
+     "strike": 185.0,
+     "lastPrice": 47.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 44.0,
+     "openInterest": 29.0
+    },
+    {
+     "strike": 190.0,
+     "lastPrice": 52.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 360.0,
+     "openInterest": 107.0
+    },
+    {
+     "strike": 195.0,
+     "lastPrice": 57.65,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5314.0,
+     "openInterest": 1543.0
+    },
+    {
+     "strike": 200.0,
+     "lastPrice": 62.7,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 4374.0,
+     "openInterest": 2749.0
+    },
+    {
+     "strike": 205.0,
+     "lastPrice": 68.4,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 18.0,
+     "openInterest": 21.0
+    },
+    {
+     "strike": 210.0,
+     "lastPrice": 71.2,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 262.0,
+     "openInterest": 75.0
+    },
+    {
+     "strike": 215.0,
+     "lastPrice": 78.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 522.0,
+     "openInterest": 148.0
+    },
+    {
+     "strike": 220.0,
+     "lastPrice": 82.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 348.0,
+     "openInterest": 99.0
+    },
+    {
+     "strike": 225.0,
+     "lastPrice": 86.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1126.0,
+     "openInterest": 326.0
+    },
+    {
+     "strike": 230.0,
+     "lastPrice": 94.45,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 235.0,
+     "lastPrice": 94.42,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 240.0,
+     "lastPrice": 97.18,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 11.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 245.0,
+     "lastPrice": 129.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 250.0,
+     "lastPrice": 133.25,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 255.0,
+     "lastPrice": 130.31,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 260.0,
+     "lastPrice": 144.1,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 265.0,
+     "lastPrice": 137.4,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 270.0,
+     "lastPrice": 142.42,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 275.0,
+     "lastPrice": 133.79,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 280.0,
+     "lastPrice": 136.53,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 285.0,
+     "lastPrice": 126.0,
+     "bid": 166.1,
+     "ask": 171.8,
+     "impliedVolatility": 6.42651563873291,
+     "volume": 4.0,
+     "openInterest": 26.0
+    },
+    {
+     "strike": 290.0,
+     "lastPrice": 152.75,
+     "bid": 151.0,
+     "ask": 158.1,
+     "impliedVolatility": 3.541016772460937,
+     "volume": 3.0,
+     "openInterest": 2.0
+    },
+    {
+     "strike": 295.0,
+     "lastPrice": 120.46,
+     "bid": 176.0,
+     "ask": 181.6,
+     "impliedVolatility": 6.5424822906494144,
+     "volume": null,
+     "openInterest": 23.0
+    },
+    {
+     "strike": 300.0,
+     "lastPrice": 151.3,
+     "bid": 166.0,
+     "ask": 170.8,
+     "impliedVolatility": 4.415531824340819,
+     "volume": 2.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 305.0,
+     "lastPrice": 126.7,
+     "bid": 185.8,
+     "ask": 191.4,
+     "impliedVolatility": 6.645997786254885,
+     "volume": 12.0,
+     "openInterest": 20.0
+    },
+    {
+     "strike": 310.0,
+     "lastPrice": 180.9,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 315.0,
+     "lastPrice": 199.65,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 5.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 325.0,
+     "lastPrice": 135.6,
+     "bid": 205.6,
+     "ask": 211.1,
+     "impliedVolatility": 6.854493619384765,
+     "volume": 71.0,
+     "openInterest": 35.0
+    },
+    {
+     "strike": 330.0,
+     "lastPrice": 142.21,
+     "bid": 210.6,
+     "ask": 216.1,
+     "impliedVolatility": 6.911378313903808,
+     "volume": null,
+     "openInterest": 1.0
+    },
+    {
+     "strike": 335.0,
+     "lastPrice": 200.62,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 3.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 340.0,
+     "lastPrice": 150.5,
+     "bid": 220.5,
+     "ask": 226.0,
+     "impliedVolatility": 7.008790301513672,
+     "volume": null,
+     "openInterest": 18.0
+    },
+    {
+     "strike": 345.0,
+     "lastPrice": 232.33,
+     "bid": 193.5,
+     "ask": 200.3,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 8.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 350.0,
+     "lastPrice": 212.5,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 355.0,
+     "lastPrice": 162.7,
+     "bid": 235.3,
+     "ask": 240.8,
+     "impliedVolatility": 7.140626074218751,
+     "volume": null,
+     "openInterest": 7.0
+    },
+    {
+     "strike": 365.0,
+     "lastPrice": 228.6,
+     "bid": 226.0,
+     "ask": 233.1,
+     "impliedVolatility": 4.260746861572265,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 375.0,
+     "lastPrice": 228.5,
+     "bid": 241.0,
+     "ask": 245.9,
+     "impliedVolatility": 5.172366815795898,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 380.0,
+     "lastPrice": 232.89,
+     "bid": 241.0,
+     "ask": 248.2,
+     "impliedVolatility": 4.395024037475586,
+     "volume": 1.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 400.0,
+     "lastPrice": 236.15,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 0.0
+    },
+    {
+     "strike": 450.0,
+     "lastPrice": 290.4,
+     "bid": 0.0,
+     "ask": 0.0,
+     "impliedVolatility": 1.0000000000000003e-05,
+     "volume": 2.0,
+     "openInterest": 0.0
+    }
+   ]
+  },
+  "2026-12-21": {
+   "calls": [
+    {
+     "strike": 110.0,
+     "lastPrice": 25.3,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 19.2,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 16.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 19.3,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 14.94,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 10.3,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 9.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 10.3,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 9.73,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 7.75,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 7.45,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 7.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 6.67,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 6.48,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 5.87,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 5.2,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 4.9,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 4.25,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 5.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 3.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 3.24,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 3.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 2.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 2.14,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 1.9,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 1.78,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 1.35,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 0.94,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 157.5,
+     "lastPrice": 0.7,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 0.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 162.5,
+     "lastPrice": 0.28,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 0.22,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 167.5,
+     "lastPrice": 0.26,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 170.0,
+     "lastPrice": 0.2,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 175.0,
+     "lastPrice": 0.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 180.0,
+     "lastPrice": 0.1,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 185.0,
+     "lastPrice": 0.07,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 190.0,
+     "lastPrice": 0.09,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 200.0,
+     "lastPrice": 0.02,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 215.0,
+     "lastPrice": 0.04,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    }
+   ],
+   "puts": [
+    {
+     "strike": 65.0,
+     "lastPrice": 0.02,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 70.0,
+     "lastPrice": 0.01,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 75.0,
+     "lastPrice": 0.15,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 80.0,
+     "lastPrice": 0.03,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 85.0,
+     "lastPrice": 0.08,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 90.0,
+     "lastPrice": 0.15,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 95.0,
+     "lastPrice": 0.08,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 100.0,
+     "lastPrice": 0.07,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 0.2,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 107.0,
+     "lastPrice": 0.23,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 108.0,
+     "lastPrice": 0.16,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 109.0,
+     "lastPrice": 0.22,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 0.26,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 111.0,
+     "lastPrice": 0.16,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 112.0,
+     "lastPrice": 0.18,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 113.0,
+     "lastPrice": 0.21,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 114.0,
+     "lastPrice": 0.35,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 115.0,
+     "lastPrice": 0.37,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 0.53,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 0.53,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 118.0,
+     "lastPrice": 0.69,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 0.55,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 0.78,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 121.0,
+     "lastPrice": 0.66,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 122.0,
+     "lastPrice": 1.07,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 1.21,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 124.0,
+     "lastPrice": 1.48,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 1.49,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 1.72,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 1.68,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 1.66,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 2.33,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 2.32,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 3.25,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 2.45,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 3.35,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 3.41,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 3.62,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 4.23,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 4.74,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 4.79,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 6.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 6.45,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 7.16,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 5.65,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 8.35,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 8.85,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 7.91,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 8.75,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 12.93,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 13.27,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 13.25,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 14.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 18.09,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 33.78,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    }
+   ]
+  },
+  "2026-12-23": {
+   "calls": [
+    {
+     "strike": 120.0,
+     "lastPrice": 18.24,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 13.89,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 13.02,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 12.61,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 8.35,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 8.1,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 8.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 6.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 6.6,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 6.37,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 6.25,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 5.38,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 4.4,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 3.98,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 3.65,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 3.55,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 3.25,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 2.75,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 148.0,
+     "lastPrice": 3.75,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 149.0,
+     "lastPrice": 2.47,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 2.28,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 1.51,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 1.24,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 157.5,
+     "lastPrice": 1.35,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 0.63,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 162.5,
+     "lastPrice": 0.44,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 0.36,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 167.5,
+     "lastPrice": 0.22,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 170.0,
+     "lastPrice": 0.23,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 175.0,
+     "lastPrice": 0.1,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 180.0,
+     "lastPrice": 0.06,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 185.0,
+     "lastPrice": 0.06,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 215.0,
+     "lastPrice": 0.03,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    }
+   ],
+   "puts": [
+    {
+     "strike": 65.0,
+     "lastPrice": 0.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 70.0,
+     "lastPrice": 0.04,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 75.0,
+     "lastPrice": 0.04,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 80.0,
+     "lastPrice": 0.07,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 90.0,
+     "lastPrice": 0.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 95.0,
+     "lastPrice": 0.09,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 100.0,
+     "lastPrice": 0.07,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 103.0,
+     "lastPrice": 0.12,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 105.0,
+     "lastPrice": 0.25,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 110.0,
+     "lastPrice": 0.12,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 114.0,
+     "lastPrice": 0.53,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 116.0,
+     "lastPrice": 0.85,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 117.0,
+     "lastPrice": 0.78,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 118.0,
+     "lastPrice": 0.8,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 119.0,
+     "lastPrice": 1.05,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 120.0,
+     "lastPrice": 0.99,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 123.0,
+     "lastPrice": 1.31,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 125.0,
+     "lastPrice": 1.45,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 126.0,
+     "lastPrice": 1.39,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 127.0,
+     "lastPrice": 2.36,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 128.0,
+     "lastPrice": 2.3,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 129.0,
+     "lastPrice": 2.32,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 130.0,
+     "lastPrice": 2.8,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 131.0,
+     "lastPrice": 2.73,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 132.0,
+     "lastPrice": 3.75,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 133.0,
+     "lastPrice": 4.2,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 134.0,
+     "lastPrice": 4.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 135.0,
+     "lastPrice": 4.7,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 136.0,
+     "lastPrice": 5.2,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 137.0,
+     "lastPrice": 6.33,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 138.0,
+     "lastPrice": 5.94,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 139.0,
+     "lastPrice": 6.0,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 140.0,
+     "lastPrice": 6.65,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 141.0,
+     "lastPrice": 7.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 142.0,
+     "lastPrice": 6.15,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 143.0,
+     "lastPrice": 7.55,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 144.0,
+     "lastPrice": 7.3,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 145.0,
+     "lastPrice": 9.45,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 146.0,
+     "lastPrice": 10.77,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 147.0,
+     "lastPrice": 11.47,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 150.0,
+     "lastPrice": 13.74,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 152.5,
+     "lastPrice": 14.5,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 155.0,
+     "lastPrice": 22.15,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 160.0,
+     "lastPrice": 22.76,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    },
+    {
+     "strike": 165.0,
+     "lastPrice": 26.15,
+     "bid": null,
+     "ask": null,
+     "impliedVolatility": 0.0,
+     "volume": null,
+     "openInterest": null
+    }
+   ]
+  }
+ },
+ "derived_atm_iv": {
+  "2026-12-11": {
+   "atm_strike": 139.0,
+   "call_iv": null,
+   "put_iv": null,
+   "avg_iv": null,
+   "T_years": 0.0
+  },
+  "2026-12-14": {
+   "atm_strike": 139.0,
+   "call_iv": 0.6587,
+   "put_iv": 0.6587,
+   "avg_iv": 0.6587,
+   "T_years": 0.0082
+  },
+  "2026-12-16": {
+   "atm_strike": 139.0,
+   "call_iv": 0.6649,
+   "put_iv": 0.6762,
+   "avg_iv": 0.6705,
+   "T_years": 0.0137
+  },
+  "2026-12-18": {
+   "atm_strike": 139.0,
+   "call_iv": 0.7019,
+   "put_iv": 0.7054,
+   "avg_iv": 0.7036,
+   "T_years": 0.0192
+  },
+  "2026-12-21": {
+   "atm_strike": 139.0,
+   "call_iv": 0.6184,
+   "put_iv": 0.6802,
+   "avg_iv": 0.6493,
+   "T_years": 0.0274
+  },
+  "2026-12-23": {
+   "atm_strike": 139.0,
+   "call_iv": 0.6127,
+   "put_iv": 0.6177,
+   "avg_iv": 0.6152,
+   "T_years": 0.0329
+  }
+ },
+ "shares_outstanding": 8246541218,
+ "market_cap_reported": 1890755805184,
+ "market_cap_computed": 1148083478436.5386,
+ "cap_sane": true,
+ "identity_suspect": true,
+ "quality_flags": [
+  "periodic filing(s) ['10-Q', '10-Q'] dated after 424B4 basis 2026-03-31 \u2014 re-verify shares_424b4"
+ ]
+}

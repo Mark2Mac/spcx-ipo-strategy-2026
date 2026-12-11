@@ -1,0 +1,39 @@
+{
+ "checkpoint": "2026-12-11-1058-auto",
+ "created_utc": "2026-12-11T10:58:44.489612+00:00",
+ "git_head": "bc943d2354a4b819d3853ed1a593225c1995e7c0",
+ "python": "3.13.18",
+ "universe": [
+  "GOOGL",
+  "TSLA",
+  "NDAQ",
+  "HOOD",
+  "VIRT",
+  "GS",
+  "MS",
+  "RKLB",
+  "ASTS",
+  "LMT",
+  "^GSPC",
+  "^NDX",
+  "^VIX"
+ ],
+ "artifacts": {
+  "universe_prices.parquet": "d7cd71c4d4b0ae04",
+  "quality_reports.json": "8ec4060bf4d7a400",
+  "sources.json": "c686ea1eacb27a05",
+  "polymarket.json": "89b2d32c414eacd1",
+  "edgar_filings.json": "44bcc07730baf598",
+  "hn_attention.csv": "6bb544fb5b28f146",
+  "hn_meta.json": "09ce855fddd95f8a",
+  "wikipedia_pageviews.csv": "a49edaad9e27075f",
+  "risk_free.json": "c6e5d0c6b42f74d8",
+  "benchmarks.json": "c10e87159ccdface",
+  "spcx_ohlcv.parquet": "1e6025f258bb8d54",
+  "spcx_market.json": "eb959f94a0caba17",
+  "montecarlo.json": "90988ee95cb6fc66",
+  "pip_freeze.txt": "33d5df513f89f500"
+ },
+ "errors": {},
+ "purpose": "Frozen evidence for the ex-post evaluation protocol in EVALUATION.md"
+}

@@ -1,0 +1,36 @@
+{
+ "config": {
+  "n_paths": 10000,
+  "horizon_days": 70,
+  "event_day": 45,
+  "spcx_s0": 150.0,
+  "spcx_vol": 0.7,
+  "spcx_drift": 0.0,
+  "jump_mean": -0.08,
+  "jump_std": 0.12,
+  "googl_value_eur": 1200.0,
+  "googl_vol": 0.28,
+  "googl_drift": 0.06,
+  "rho": 0.45,
+  "t_dof": 4,
+  "fx_eurusd": 1.0836584568023682,
+  "seed": 7
+ },
+ "spread": {
+  "long_strike": 140.0,
+  "short_strike": 135.0,
+  "debit": 2.2,
+  "contracts": 1
+ },
+ "report": {
+  "mean": 72.7712838516901,
+  "median": 86.12268366537363,
+  "VaR95": 319.7753347534489,
+  "ES95": 391.4456459533795,
+  "p_loss": 0.3765,
+  "p_loss_gt_200": 0.1457,
+  "best_5pct": 447.5791095972201,
+  "worst_path": -632.991542835378
+ },
+ "fx_source": "live EURUSD=X"
+}
